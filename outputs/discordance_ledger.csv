@@ -1,0 +1,4 @@
+"start","end","n_prop","gc_strict","gc_lenient","gc_delta","snv_strict","snv_lenient","snv_delta","risk_strict","risk_lenient","discordant","priority"
+201,300,0.36,NA,42.19,NA,0,36,36,FALSE,TRUE,TRUE,"RE_SEQ_TRIAGE"
+1,100,0,50,50,0,3,3,0,TRUE,TRUE,FALSE,"AGREE"
+101,200,0,46,46,0,0,0,0,FALSE,FALSE,FALSE,"AGREE"
